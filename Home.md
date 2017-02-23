@@ -2,4 +2,4 @@ Welcome to the ALE wiki. This wiki contains some general information about the p
 
 ## Important Pages
 
-* [The Roadmap](../Roadmap)
+* [The Roadmap](/w0rp/ale/wiki/Roadmap)
