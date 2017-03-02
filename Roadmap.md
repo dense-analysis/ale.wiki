@@ -28,8 +28,18 @@ The goal for linter integrations in ALE should generally be to push as hard as p
 
 ## Ideas for the future
 
+_Ideas will be added here later..._
+
+## Ideas considered, but abandoned
+
 ### Co-operation with other linter plugins
 
 #### Rationale
 
 Vim plugin linting tools are typically designed to be the sole linting plugin installed. Some older linting tools may not have some of the more modern features which ALE offers, but they probably instead offer a much wider variety of linter integrations. It would be advantageous for ALE to be tweaked so it can run alongside existing linting tools, if at all possible. Then ALE could be used for running its best linters, while other existing linter integrations in older tools could be used until ALE is capable of replacing them to some level of satisfaction.
+
+#### Conclusions
+
+While it would be nice to co-operate with other linter plugins, doing so in practice is either impossible or so difficult the efforts to implement such a feature would consume all available development time. If ALE development is focused solely on working with existing plugins, development will stagnate, and no real progress will ever be made for ALE. For these reasons, ALE will never co-operate with other linter programs. Users must choose between ALE or another plugin.
+
+Some warning messages may be added to ALE in future. It would be useful for the plugin to inform users that because another linter plugin is currently installed, that ALE might not work properly. Some mechanism could be offered for disabling these warnings, probably with a simple global variable.
