@@ -2,6 +2,7 @@ Welcome to the ALE wiki. This wiki contains some general information about the p
 
 ## Important Pages
 
+* [Design Goals](/w0rp/ale/wiki/Design-Goals)
 * [The Roadmap](/w0rp/ale/wiki/Roadmap)
 
 ## Help Wanted
