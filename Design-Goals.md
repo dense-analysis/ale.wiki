@@ -15,3 +15,5 @@ Just about everything should be documented and covered with tests.
 By and large, people shouldn't pay for the functionality they don't use. Care should be taken when adding new features so supporting new features doesn't degrade the general linting performance.
 
 LSP support will become more important as time goes on. ALE should provide better support for LSP features as time goes on.
+
+When merging pull requests, you should respond with `Cheers! :beers:`, purely for comedy value.
