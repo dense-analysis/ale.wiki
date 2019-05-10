@@ -1,5 +1,3 @@
-# LANAGUAGE HERE Integration
-
 This wiki page is a template for how wiki pages describing integration with
 a particular language. Copy and paste this page into a new one to create 
 more pages.
