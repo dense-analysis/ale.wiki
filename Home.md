@@ -9,7 +9,6 @@ This wiki documents how to install and configure linters for particular language
 ## Important Pages
 
 * [Developer documentation](https://github.com/w0rp/ale/blob/master/doc/ale-development.txt) (Use `:help ale-development`)
-* [The Roadmap](/w0rp/ale/wiki/Roadmap)
 
 ## Help Wanted
 
