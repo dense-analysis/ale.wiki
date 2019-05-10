@@ -39,7 +39,7 @@ automatically for checking your code.
 
 ### Flow
 
-Using `check-contents` and the flow language server have problems which make using either annoying to use. The `check-contents` command doesn't load types from other files correctly. The `flow` language server deletes all of the type errors for files when you save them. Here is what needs to be fixed.
+Using `check-contents` and the flow language server have problems which make using either annoying to use. The `check-contents` command doesn't load types from other files correctly. The `flow` language server deletes all of the type errors for files when you edit a file. Here is what needs to be fixed.
 
 * ALE should eventually switch to using flow's language server only by default if a new enough version of flow is installed.
 * The flow maintainers need to fix [this bug](https://github.com/facebook/flow/issues/7009). This bug prevents you from being able to check for flow errors while you type.
