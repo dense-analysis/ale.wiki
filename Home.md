@@ -4,6 +4,7 @@ Welcome to the ALE wiki. This wiki contains some general information about the p
 
 This wiki documents how to install and configure linters for particular languages, plus some known issues which might cause problems for you. If you wish to add a page for a new language, you can copy [the template](https://github.com/w0rp/ale/wiki/Language-Integration-Template) into a new wiki page.
 
+* [Java](https://github.com/w0rp/ale/wiki/Java)
 * [JavaScript and TypeScript](https://github.com/w0rp/ale/wiki/JavaScript-and-TypeScript-integration)
 
 ## Important Pages
