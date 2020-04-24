@@ -1,5 +1,5 @@
 # Eclipselsp Linter Installation Guide
-
+If your're planning to use your _package manager_ to install **jdtls** then read Notes at the end.
    *  First go to https://github.com/eclipse/eclipse.jdt.ls
    *  Clone the repository at your convenient place. Command to do that is<br/> `git clone https://github.com/eclipse/eclipse.jdt.ls.git`<br/> I have cloned it at `/home/myname`, so I will use this path from now on.
    *  The above command will create a new directory named `eclipse.jdt.ls`. `cd` into this directory.
@@ -7,6 +7,8 @@
    *  Go to your `.vimrc` file (or other file you have to setup configurations for vim) and then add the following line :<br/> `let g:ale_java_eclipselsp_path = '/home/myname/eclipse.jdt.ls'`
 
 ***
+### Notes for using package manager.
+I used Arch User Repository (AUR) to install `jdtls` but couldn't make it run with ALE. I have noticed that it has a bit different directory structure. So, I recommend to directly build from GitHub Repo, as shown in above steps.
 
 ### Notes for multi-package Java Projects
 
@@ -25,7 +27,6 @@ Follow these steps :
 ```
 That's it! Everything should be working fine. Enjoy ALE.
 
-***
 #### Sample `.project` file : 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
