@@ -33,10 +33,6 @@ automatically for checking your code.
 
 ## Outstanding issues
 
-### ESLint
-
-* Code fixed with ESLint doesn't respect `ale_javascript_eslint_options`. [#1989](https://github.com/w0rp/ale/issues/1989)
-
 ### Flow
 
 Using `check-contents` and the flow language server have problems which make using either annoying to use. The `check-contents` command doesn't load types from other files correctly. The `flow` language server deletes all of the type errors for files when you edit a file. Here is what needs to be fixed.
