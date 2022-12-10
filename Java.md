@@ -77,3 +77,40 @@ The Java language server will look for the dependencies you specify in `external
 
 Manually finding all dependencies and adding them to the dictionary is not efficient. Instead you can install the [vim-android](https://github.com/hsanson/vim-android) plugin. This plugin detects the presence of ALE and automatically fills the classPath with all dependencies for Gradle and Android projects.
 
+### Eclipse JDT
+
+Download latest pre-build JDT from https://download.eclipse.org/jdtls/milestones/ and set set g:ale_java_eclipselsp_path to the path where you uncompressed it in your vim configuration:
+
+```
+let g:ale_java_eclipselsp_path = '/path/to/jdt-1.18.0'
+```
+
+Make sure to download Java 17 and set it as system default or set `g:ale_java_eclipselsp_executable` to the java 17 executable in your vim configuration. JDT 1.14.0 and newer won't work with older versions of java:
+
+```
+let g:ale_java_eclipselsp_executable = '/usr/lib/jvm/java-17-amazon-corretto/bin/java'
+```
+
+Also enable `eclipselsp` for java files in your vim configuration:
+
+```
+let g:ale_linters = {'java': ['eclipselsp']}
+```
+
+For auto-complete to work you must have enabled autoimport:
+
+```
+let g:ale_completion_autoimport = 1
+```
+
+#### Android Support
+
+1. Add [vim-android](https://github.com/hsanson/vim-android) to your vim plugins.
+2. Android requires Java [8](https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html) or [11](https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/downloads-list.html) so make sure to make it your system default. In this case is important to set `g:ale_java_eclipselsp_executable` to java 17 binary. This would allow gradle (vim-android) to build android projects using the system java version (8 or 11) and JDT run using java 17.
+
+Notes:
+
+1. Make sure you current directory is the root of the android project.
+2. Give it some time so vim-android builds the project and gets the dependencies.
+3. vim-android will generate a .classpath that includes android dependencies. This file is then used by eclipselsp to find them.
+4. Unfortunatelly there is no way for vim-android to notify JDT about changes to the dependencies. Therefore changes to gradle dependencies require a restart of JDT to take effect.
