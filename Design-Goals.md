@@ -1,1 +1,1 @@
-Move to the online documentation: https://github.com/w0rp/ale/blob/master/doc/ale-development.txt
+Move to the online documentation: https://github.com/dense-analysis/ale/blob/master/doc/ale-development.txt
